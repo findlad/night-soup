@@ -30,6 +30,10 @@ export const kitchenVideos: KitchenVideo[] = [
     displayName: 'Man Who Sold The World, live at the Dirty Duck',
     youtubeUrl: 'https://youtu.be/RzGzSAe05F4',
   },
+    {
+    displayName: 'Semi-Charmed Life, live at the Dirty Duck',
+    youtubeUrl: 'https://youtu.be/gkppmb4AODw',
+  },
 
   {
     displayName: 'Flagpole Sitta, live at the Dirty Duck',
@@ -43,6 +47,10 @@ export const kitchenVideos: KitchenVideo[] = [
     displayName: 'Ashes to Ashes, live at the Dirty Duck',
     youtubeUrl: 'https://youtu.be/JAAF6SCWB-g',
   },
+      {
+    displayName: 'Blew, live at the Dirty Duck',
+    youtubeUrl: 'https://youtu.be/2I3OXBhXx7Y',
+  },
     {
     displayName: 'Wake Up, live at the Dirty Duck',
     youtubeUrl: 'https://youtu.be/i6keDWkE1_w',
@@ -55,6 +63,9 @@ export const kitchenVideos: KitchenVideo[] = [
     displayName: '1979, live at the Dirty Duck',
     youtubeUrl: 'https://youtu.be/GfcuWD4t4gA',
   },
+      {
+    displayName: 'Everlong, live at the Dirty Duck',
+    youtubeUrl: 'https://youtu.be/N04-di67eLY',},
     {
     displayName: 'Mary On A Cross, live at the Dirty Duck',
     youtubeUrl: 'https://youtu.be/KNOHuSoXvLM',
